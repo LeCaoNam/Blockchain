@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# CKBlockchain
-=======
 # 🚗 Vehicle DApp — Hệ thống quản lý xe Blockchain
 
 ## 📋 Giới thiệu
@@ -115,5 +112,4 @@ vehicle-dapp/
 ```
 
 ## 📄 License
-MIT
->>>>>>> e2412a3 (fix: remove nested git)
+
